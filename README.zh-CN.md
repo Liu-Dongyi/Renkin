@@ -1,6 +1,3 @@
-     **简体中文** | [English](README.md)
-
-
 # Renkin
 
 在手机上制作你自己的 Android 图标包。
