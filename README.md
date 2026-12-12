@@ -13,7 +13,7 @@
 </p>
 
 ---
-简体中文 (README.zh-CN.md) | English (README.md)
+**English** | [简体中文](doc/README_zh-CN.md)
 
 Renkin builds a real, installable icon pack from your own choices — no PC, no account, offline.
 Pick icons from packs you already have, redraw or recolour them, then compile and sign the pack
