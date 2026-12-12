@@ -1,4 +1,6 @@
-简体中文 (README.zh-CN.md) | English (README.md)
+     **English** | [简体中文](README.zh-CN.md)
+
+
 # Renkin
 
 在手机上制作你自己的 Android 图标包。
